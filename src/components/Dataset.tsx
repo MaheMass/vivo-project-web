@@ -16,8 +16,8 @@ const classes = [
 
 const splits = [
   { label: 'Training', value: '70%', count: '2,499' },
-  { label: 'Validation', value: '15%', count: '536' },
-  { label: 'Test', value: '15%', count: '535' },
+  { label: 'Validation', value: '20%', count: '714' },
+  { label: 'Test', value: '10%', count: '357' },
 ];
 
 export default function Dataset() {
